@@ -160,19 +160,6 @@ header nav a.act:not(.btn) {
   color: var(--primary-dark);
 }
 
-/* 4. Buttons */
-/* .btn {
-  display: inline-block;
-  padding: 12px 27px;
-  border: 2px solid var(--primary);
-  border-radius: 5px;
-  background: var(--primary);
-  color: var(--dark) !important;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.3s ease;
-} */
 .contact-btn {
   background: #25D366;
   border-color: #25D366;
@@ -678,26 +665,6 @@ form .row label {
   border-color: #293849;
   background: #293849;
 }
-
-/* 14. Footer */
-/* footer {
-  padding: 35px 0;
-  background: var(--dark);
-  color: #aaaaaa;
-  font-size: 14px;
-}
-
-footer .wrap {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.f2 {
-  color: #dddddd;
-} */
 
 
 /* ==========================================================================

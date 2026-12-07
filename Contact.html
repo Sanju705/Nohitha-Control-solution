@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Nohitha Control Solution</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="top"><div class="wrap">
+    <a href="tel:+919553376155"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' aria-hidden='true'><path d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z'/></svg>+91 95533 76155</a>
+    <!-- <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' aria-hidden='true'><rect x='3' y='3' width='18' height='18' rx='5'/><circle cx='12' cy='12' r='4'/><circle cx='17.5' cy='6.5' r='1' fill='currentColor'/></svg><span>Instagram</span></a> -->
+    <div class="top"><div class="wrap">
+<!-- Phone -->
+<a href="tel:+917702857880">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>
+  </svg>
+  +91 77028 57880
+</a>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/+919553376155" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.1-5.3A8.4 8.4 0 1 1 21 11.5Z"/>
+    <path d="M9 9c.5 2 2 3.5 4 4l1-1 2 1-.5 2c-4 1-8-3-8-7l2-.5 1 2Z"/>
+  </svg>
+  WhatsApp
+</a>
+
+<!-- Email -->
+<a href="mailto:kamanisanju2705@gmail.com?subject=Job Application">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <rect x="3" y="5" width="18" height="14" rx="2"/>
+    <path d="m3 7 9 6 9-6"/>
+  </svg>
+  Email Us
+</a>
+
+<!-- Instagram -->
+<!-- <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+  </svg>
+  Instagram
+</a> -->
+
+&#x20;</div></div>
+
+  </div></div>
+  <div class="wrap nav">
+    <!-- <a href="index.html" class="logo"><i>⚡</i><span>Nohitha <em>Control Solution</em></span></a> -->
+     <a href="index.html" class="logo"><img src="./photos/logo 1.png" alt="Nohitha Control Solution logo" class="logo-img"><span><span>NCS |</span> Nohitha <em>Control Solution</em></span></a>
+    <nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html" class=act>Contact</a><a href="quote.html" class="btn">Quote</a></nav>
+  </div>
+</header>
+<main>
+<div class="pt"><div class="wrap"><h1>Contact Us</h1><p>Questions about a panel or a project? Send us a message.</p></div></div>
+<section><div class="wrap"><div class="contact">
+  <form id="contactForm">
+  <label>
+    Your name
+    <input type="text" id="name" required>
+  </label>
+
+  <label>
+    Phone
+    <input type="tel" id="phone" required>
+  </label>
+
+  <label>
+    Email
+    <input type="email" id="email">
+  </label>
+
+  <label>
+    Message
+    <textarea id="message" rows="5" required></textarea>
+  </label>
+
+  <button class="btn" type="submit" value="whatsapp">Send via WhatsApp</button>
+</form>
+
+</div></div></section>
+</main>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const message = document.getElementById("message").value.trim();
+  const subject = "Contact enquiry from " + name;
+  const body =
+    "Name: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Email: " + email + "\n\n" +
+    "Message:\n" + message;
+
+  if (event.submitter.value === "whatsapp") {
+    const whatsappMessage =
+      "Hello, I have a new enquiry.\n\n" + body;
+    const whatsappURL =
+      "https://wa.me/919553376155?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank", "noopener");
+    return;
+  }
+
+  window.location.href =
+    "mailto:kamanisanju2705@gmail.com?subject=" +
+    encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+});
+
+
+</script>
+</body>
+</html>
